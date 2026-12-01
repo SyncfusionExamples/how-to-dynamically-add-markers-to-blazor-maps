@@ -32,18 +32,21 @@ This sample demonstrates how to dynamically add markers to the Syncfusion [Blazo
 
 **Visual Studio Code**
 
-1. Clone or download this repository.
-2. Open the repository folder in Visual Studio Code.
-3. Open the integrated terminal.
-4. Navigate to the project directory containing `MauiAppMapsVersion7.csproj`.
-
-```bash
-dotnet restore
-dotnet run
-```
-
-5. Launch the application using a supported .NET MAUI environment and view the page that hosts the Maps sample.
-
+1. Open the repository folder in Visual Studio Code.
+2. Open the integrated terminal.
+3. Navigate to the directory containing `.csproj` file.
+4. Restore the NuGet packages by running the following command:
+   ```bash
+   dotnet restore
+   ```
+5. Build the application by running the following command:
+   ```bash
+   dotnet build
+   ```
+6. Run the application by executing the following command:
+   ```bash
+   dotnet run
+   ```
 
 ## Support and Feedback
 
