@@ -14,16 +14,37 @@ The [map page](Components/Pages/Index.razor) opens with two markers on OpenStree
 
 ## Prerequisites
 
-- [.NET 10 SDK](https://dotnet.microsoft.com/en-us/download/dotnet/10.0). No .NET MAUI workload is required.
-- [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/).
-- Network access to OpenStreetMap for the map tiles.
-- A [Syncfusion license](https://www.syncfusion.com/sales/pricing?category=ui-components) for the installed package version. Set `SYNCFUSION_LICENSE_KEY` in the environment without committing the key.
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
 ## Run with Visual Studio
 
-**Visual Studio 2026:** Open [BlazorMaps.csproj](BlazorMaps.csproj) and launch it with the project launch profile.
+**Visual Studio 2026**:
 
-**Visual Studio Code:** Open the project folder and launch the Blazor Web App with C# Dev Kit.
+* Clone or download this repository.
+* Open the project (`BlazorMaps.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
+
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `BlazorMaps.csproj` file is located.
+* Restore the project dependencies:
+
+```bash
+dotnet restore
+```
+
+* Run the application:
+
+```bash
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
 
 ## References
 

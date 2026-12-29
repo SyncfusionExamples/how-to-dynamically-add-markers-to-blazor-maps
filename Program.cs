@@ -1,7 +1,5 @@
 using BlazorMaps.Components;
-using MauiAppMapsVersion7.Data;
 using Syncfusion.Blazor;
-using Syncfusion.Licensing;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -10,12 +8,6 @@ builder.Services.AddRazorComponents()
     .AddInteractiveServerComponents();
 
 builder.Services.AddSyncfusionBlazor();
-builder.Services.AddSingleton<WeatherForecastService>();
-
-if (builder.Configuration["SYNCFUSION_LICENSE_KEY"] is { Length: > 0 } licenseKey)
-{
-    SyncfusionLicenseProvider.RegisterLicense(licenseKey);
-}
 
 var app = builder.Build();
 
