@@ -1,4 +1,4 @@
-﻿@page "/"
+@page "/"
 
 @using Syncfusion.Blazor.Maps
 @using System.Collections.ObjectModel;
@@ -26,12 +26,12 @@
 
 @code
 {
-    SfMaps sfMaps;
+    SfMaps sfMaps = default!;
     public class MapMarker
     {
         public double Latitude { get; set; }
         public double Longitude { get; set; }
-        public string Name { get; set; }
+        public required string Name { get; set; }
     }
 
     private ObservableCollection<MapMarker> Cities = new ObservableCollection<MapMarker> {
